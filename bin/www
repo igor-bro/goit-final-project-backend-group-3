@@ -9,7 +9,7 @@ import ddebug from 'debug';
 import { createServer } from 'http';
 
 
-const debug = ddebug('goit-final-project-backend-group-3:server');
+const debug = ddebug('foodies-recipe-api:server');
 
 /**
  * Get port from environment and store in Express.
